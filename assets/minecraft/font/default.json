@@ -45,6 +45,21 @@
       {"type": "bitmap", "file": "gui/sprites/server_icons/logos/ritchfork.png", "ascent": 7, "height": 8, "chars": ["\ue599"]},
       {"type": "bitmap", "file": "gui/sprites/server_icons/logos/ardacraft.png", "ascent": 7, "height": 8, "chars": ["\ue691"]},
       
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/any_all.png", "ascent": 11, "height": 16, "chars": ["\uf800"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/they_them.png", "ascent": 11, "height": 16, "chars": ["\uf801"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/they_her.png", "ascent": 11, "height": 16, "chars": ["\uf802"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/they_him.png", "ascent": 11, "height": 16, "chars": ["\uf803"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/she_her.png", "ascent": 11, "height": 16, "chars": ["\uf804"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/she_they.png", "ascent": 11, "height": 16, "chars": ["\uf805"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/she_he.png", "ascent": 11, "height": 16, "chars": ["\uf806"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/he_him.png", "ascent": 11, "height": 16, "chars": ["\uf807"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/he_they.png", "ascent": 11, "height": 16, "chars": ["\uf808"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/he_she.png", "ascent": 11, "height": 16, "chars": ["\uf809"]},
+
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/core.png", "ascent": 11, "height": 16, "chars": ["\uf810"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/overlay.png", "ascent": 11, "height": 16, "chars": ["\uf811"]},
+      {"type": "bitmap", "file": "gui/sprites/server_icons/labels/debug.png", "ascent": 11, "height": 16, "chars": ["\uf812"]},
+      
       {"type": "bitmap", "file": "gui/sprites/server_icons/projects/temporary.png", "ascent": 7, "height": 8, "chars": ["\uf000"]},
       {"type": "bitmap", "file": "gui/sprites/server_icons/projects/cakov.png", "ascent": 7, "height": 8, "chars": ["\uf001"]},
       {"type": "bitmap", "file": "gui/sprites/server_icons/projects/deithwen.png", "ascent": 7, "height": 8, "chars": ["\uf002"]},
@@ -75,7 +90,6 @@
       {"type": "bitmap", "file": "gui/sprites/server_icons/ranks/plot_4.png", "ascent": 7, "height": 8, "chars": ["\ue594"]},
       {"type": "bitmap", "file": "gui/sprites/server_icons/ranks/patron.png", "ascent": 7, "height": 8, "chars": ["\ue595"]},
       {"type": "bitmap", "file": "gui/sprites/server_icons/ranks/patron2.png", "ascent": 7, "height": 8, "chars": ["\ue596"]},
-
       {"type": "bitmap", "file": "gui/sprites/server_icons/ranks/helper.png", "ascent": 7, "height": 8, "chars": ["\ue600"]},
 
       {"type": "bitmap", "file": "gui/sprites/server_icons/events/winner_1.png", "ascent": 7, "height": 8, "chars": ["\ue620"]},

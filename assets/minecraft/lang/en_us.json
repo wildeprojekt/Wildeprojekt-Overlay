@@ -103,7 +103,7 @@
   "metatweaks.command.teleport.self_only": "\ue690 §cYou may only teleport yourself.",
 
   "comment": "MetaTweaks Messages",
-  "metatweaks.command.reload.success": "\ue690 §dSuccessfully reloaded block-blacklist.json",
+  "metatweaks.command.reload.success": "\ue690 §dMetaTweaks block-blacklist.json reloaded",
   "metatweaks.command.reload.failed": "\ue690 §cFailed to reload block-blacklist.json",
   "metatweaks.command.waterspread.enabled": "§8(§4§lFAWE§r§8) §7Water spread enabled inside selection.",
   "metatweaks.command.waterspread.disabled": "§8(§4§lFAWE§r§8) §7Water spread disabled",
@@ -113,7 +113,7 @@
   "noportals:disabled.end": "§f\ue690 §cThis action is disabled.",
   "noportals:disabled.endGateway": "§f\ue690 §cThis action is disabled.",
   "noportals:disabled.nether": "§f\ue690 §cThis action is disabled.",
-  "noportals:commands.option.reload": "§f\ue690 §dNo Portals options reloaded",
+  "noportals:commands.option.reload": "§f\ue690 §dNo Portals config reloaded",
   "noportals:commands.option.save": "§f\ue690 §dNo Portals options saved",
   "noportals:commands.option.query": "§f\ue690 §dNo Portals option %s is currently set to: %s",
   "noportals:commands.option.set": "§f\ue690 §dNo Portals option %s is now set to: %s",
@@ -123,6 +123,12 @@
   "text.autoreconnect.disconnect.reconnect_in": "§fReconnect in §f%d§f...",
   "text.autoreconnect.disconnect.cancel": "§fCancel",
   "text.autoreconnect.disconnect.reconnect_failed": "§fCould not reconnect!",
+
+  "comment": "Player Pronouns Messages",
+  "player_pronouns.set": "§f\ue690 §dSet new pronouns:§r",
+  "player_pronouns.set_fail": "§f\ue690 §cFailed to set new pronouns",
+  "player_pronouns.custom_disabled": "§f\ue690 §cFailed to set new pronouns",
+  "player_pronouns.reload": "§f\ue690 §dPlayer Pronouns config reloaded",
 
   "comment": "Debug Messages",
   "debug.prefix": "§r§f\ue690",
