@@ -71,6 +71,8 @@
   "menu.returnToMenu": "Main Menu",
   "menu.disconnect": "Main Menu",
   "menu.returnToGame": "Resume Game",
+
+  "comment": "Connection Messages",
   "connect.authorizing": "Connecting to Wildeprojekt...",
   "connect.connecting": "Connecting to Wildeprojekt...",
   "connect.encrypting": "Connecting to Wildeprojekt...",
