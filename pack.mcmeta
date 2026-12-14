@@ -1,6 +1,28 @@
 {
-  "pack": {
-    "pack_format": 15,
-    "description": "Assets for the Wildeprojekt server"
-  }
+	"pack": {
+		"pack_format": 15,
+		"min_format": 15,
+		"max_format": 200,
+		"supported_formats": {
+			"min_inclusive": 15,
+			"max_inclusive": 200
+		},
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "text": "Required ",
+          "color": "#e2d9c9"
+        },
+        {
+          "text": "\ue690",
+          "color": "#ffffff"
+        },
+        {
+          "text": " Wildeprojekt server assets",
+          "color": "#e2d9c9"
+        }
+      ]
+    }
+	}
 }
